@@ -104,6 +104,7 @@ The server is configured using environment variables:
 * `GITLAB_URL` - The URL of the GitLab server (default: gitlab.com) - should also work with any other git based SaaS
 * `LOCAL_REPO_PATH` - The path to the local repositories (default: `/tmp/previews`)
 * `CONCURRENT_OPERATIONS` - The number of concurrent operations, such as `git pull` and 11ty builds (default: 2)
+* `HEALTH_PATH` - Path of a health check endpoint answering `200 ok` without any processing, for example `/.health-xyz` (default: none, no health endpoint)
 
 Here are environment variables defined by this script before building a template:
 
